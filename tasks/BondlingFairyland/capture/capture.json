@@ -98,5 +98,15 @@
     "method": "Template matching",
     "threshold": 0.8,
     "description": "再次结契"
+  },
+  {
+    "itemName": "member_result_continue",
+    "imageName": "capture_member_result_continue.png",
+    "roiFront": "565,195,32,29",
+    "roiBack": "537,162,90,91",
+    "method": "Template matching",
+    "threshold": 0.8,
+    "profile": "High",
+    "description": "点击结束"
   }
 ]

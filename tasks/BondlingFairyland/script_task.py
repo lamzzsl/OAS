@@ -55,12 +55,17 @@ class ScriptTask(GameUi, GeneralInvite, GeneralRoom, GeneralBattle, SwitchSoul, 
         logger.info('Update page_battle_result')
         page_result.recognizer = any_of(self.I_BATTLE_FAIL_ABANDON, self.I_CAP_AGAIN, self.I_CAP_SUCCESS,
                                         self.I_CAP_FAILURE, self.I_BATTLE_FAIL, self.I_BATTLE_SUCCESS,
+                                        self.I_MEMBER_RESULT_CONTINUE,
                                         page_result.recognizer)
         # 契灵结算弹窗会叠在战斗页面上，需要更高优先级避免被底层战斗页抢先识别。
         page_result.priority = 50
 
     def _handle_result(self, context: BattleContext, cfg: GeneralBattleConfig) -> BattleAction:
         context.reward_no_battle_ts = None
+        status = self.config.bondling_fairyland.bondling_config.user_status
+        if status in (UserStatus.MEMBER, UserStatus.handoff2) and self.appear(self.I_MEMBER_RESULT_CONTINUE):
+            self.click(random_click(), interval=1.2)
+            return BattleAction.CONTINUE
         bondling_mode = self.config.bondling_fairyland.bondling_config.bondling_mode
         cap_again = bondling_mode in [BondlingMode.MODE3, BondlingMode.MODE4]
         clicked = False
