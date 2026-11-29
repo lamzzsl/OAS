@@ -5,14 +5,14 @@ import subprocess
 
 from deploy.config import ExecutionError
 
-OFFICIAL_REPOSITORY = 'https://github.com/xylolit-mu/OnmyojiAutoScript.git'
+OFFICIAL_REPOSITORY = 'https://github.com/lamzzsl/OAS.git'
 
 
 def is_official_repository(value):
     # Accept GitHub's HTTPS and SSH spellings of the same repository only.
     return bool(re.fullmatch(
         r'(?:https://github[.]com/|git@github[.]com:|ssh://git@github[.]com/)'
-        r'xylolit-mu/OnmyojiAutoScript(?:[.]git)?/?',
+        r'lamzzsl/OAS(?:[.]git)?/?',
         str(value or '').strip(), re.IGNORECASE))
 
 
