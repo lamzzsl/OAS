@@ -13,7 +13,7 @@ from tasks.GameUi.game_ui import GameUi
 from tasks.GameUi.page import page_main, page_secret_zones, page_shikigami_records, page_battle_result, any_of
 from tasks.Secret.config import SecretConfig, Secret
 from tasks.Secret.assets import SecretAssets
-from tasks.Component.GeneralBattle.general_battle import ExitMatcher, GeneralBattle
+from tasks.Component.GeneralBattle.general_battle import BattleBehaviorScope, ExitMatcher, GeneralBattle
 from tasks.Component.GeneralBattle.config_general_battle import GeneralBattleConfig
 from tasks.Component.SwitchSoul.switch_soul import SwitchSoul
 from tasks.Component.GeneralBuff.config_buff import BuffClass
@@ -25,6 +25,13 @@ class ScriptTask(GameUi, GeneralBattle, SwitchSoul, SecretAssets):
 
     def _exit_matcher(self) -> ExitMatcher:
         return self.I_SE_FIRE
+
+    def _get_battle_behavior_scopes(self, config: GeneralBattleConfig, battle_key: str) -> dict:
+        scopes = super()._get_battle_behavior_scopes(config, battle_key)
+        if battle_key == 'secret':
+            # 低层开启、六层关闭是不同场次的指令，不能共用一次性加成标记。
+            scopes['buff'] = BattleBehaviorScope.CALL
+        return scopes
 
     @cached_property
     def match_layer(self) -> dict:
@@ -119,7 +126,7 @@ class ScriptTask(GameUi, GeneralBattle, SwitchSoul, SecretAssets):
                 success = self.run_general_battle(self.battle_config, buff=buff, battle_key="secret")
                 continue
             if not first_battle and layer == 6:
-                # 第六次关闭加成，但是发现没有这个接口。。。！！！居然没有注意到
+                # 五层仍使用金币加成，六层准备时关闭。
                 buff = []
                 if con.secret_gold_50:
                     buff.append(BuffClass.GOLD_50_CLOSE)
