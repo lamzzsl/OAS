@@ -2,8 +2,8 @@
   {
     "itemName": "page_check_activity",
     "imageName": "page_check_activity.png",
-    "roiFront": "151,18,140,41",
-    "roiBack": "141,0,192,69",
+    "roiFront": "44,674,44,25",
+    "roiBack": "9,644,142,69",
     "method": "Template matching",
     "threshold": 0.8,
     "profile": "High",
@@ -12,8 +12,8 @@
   {
     "itemName": "page_check_battle_pass",
     "imageName": "page_check_battle_pass.png",
-    "roiFront": "151,18,134,40",
-    "roiBack": "141,0,157,67",
+    "roiFront": "91,112,42,34",
+    "roiBack": "30,107,180,71",
     "method": "Template matching",
     "threshold": 0.8,
     "profile": "High",
@@ -42,8 +42,8 @@
   {
     "itemName": "page_check_battle_ap",
     "imageName": "page_check_battle_ap.png",
-    "roiFront": "151,18,141,41",
-    "roiBack": "141,0,192,69",
+    "roiFront": "155,20,63,34",
+    "roiBack": "83,0,213,65",
     "method": "Template matching",
     "threshold": 0.8,
     "profile": "High",

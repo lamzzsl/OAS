@@ -2,8 +2,8 @@
   {
     "itemName": "to_general_1",
     "imageName": "as_to_general_1.png",
-    "roiFront": "814,460,110,34",
-    "roiBack": "776,402,207,140",
+    "roiFront": "260,236,34,68",
+    "roiBack": "234,199,93,160",
     "method": "Template matching",
     "threshold": 0.8,
     "profile": "High",
@@ -22,8 +22,8 @@
   {
     "itemName": "to_battle_ap",
     "imageName": "climb_to_battle_ap.png",
-    "roiFront": "213,251,112,33",
-    "roiBack": "168,206,193,125",
+    "roiFront": "209,434,35,68",
+    "roiBack": "203,400,63,148",
     "method": "Template matching",
     "threshold": 0.8,
     "profile": "High",

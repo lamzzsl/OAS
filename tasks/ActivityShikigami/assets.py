@@ -23,13 +23,13 @@ class ActivityShikigamiAssets:
 
 	# Image Rule Assets
 	# 还未上锁图片 
-	I_UNLOCK = RuleImage(roi_front=(898,656,24,23), roi_back=(752,625,313,92), threshold=0.7, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/climb/as_unlock.png")
+	I_UNLOCK = RuleImage(roi_front=(798,651,24,23), roi_back=(752,625,313,92), threshold=0.7, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/climb/as_unlock.png")
 	# 体力爬塔阵容解锁 
-	I_AP_UNLOCK = RuleImage(roi_front=(801,651,31,30), roi_back=(758,628,313,92), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/climb/as_ap_unlock.png")
+	I_AP_UNLOCK = RuleImage(roi_front=(795,652,31,30), roi_back=(758,628,313,92), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/climb/as_ap_unlock.png")
 	# 活动通用挑战图标 
-	I_ACT_FIRE_AP100 = RuleImage(roi_front=(1134,590,90,64), roi_back=(1080,530,192,190), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/climb/climb_act_fire_ap100.png")
+	I_ACT_FIRE_AP100 = RuleImage(roi_front=(1129,591,90,64), roi_back=(1080,530,192,190), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/climb/climb_act_fire_ap100.png")
 	# boss挑战标志 
-	I_AS_BOSS_FIRE = RuleImage(roi_front=(1130,590,92,47), roi_back=(1080,530,192,190), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/climb/as_as_boss_fire.png")
+	I_AS_BOSS_FIRE = RuleImage(roi_front=(1127,602,92,47), roi_back=(1080,530,192,190), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/climb/as_as_boss_fire.png")
 	# 不使用五倍卷 
 	I_FIGHT_PENTA_DISUSE = RuleImage(roi_front=(872,651,31,30), roi_back=(746,629,330,86), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/climb/climb_fight_penta_disuse.png")
 	#  
@@ -39,15 +39,15 @@ class ActivityShikigamiAssets:
 	#  
 	I_AUTOFIGHT = RuleImage(roi_front=(533,98,207,46), roi_back=(470,73,330,86), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/climb/climb_autofight.png")
 	# 未选御魂 
-	I_ORCHI_SELECT_NONE = RuleImage(roi_front=(180,520,38,39), roi_back=(0,505,240,65), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/climb/climb_orchi_select_none.png")
+	I_ORCHI_SELECT_NONE = RuleImage(roi_front=(292,488,38,39), roi_back=(39,464,309,86), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/climb/climb_orchi_select_none.png")
 	# 切换按键 
 	I_CLIMB_MODE_SWITCH = RuleImage(roi_front=(1233,547,29,26), roi_back=(1174,511,104,82), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/climb/as_climb_mode_switch.png")
 	# 体力爬塔标志 
-	I_CLIMB_MODE_AP = RuleImage(roi_front=(1092,664,140,29), roi_back=(1071,495,186,218), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/climb/as_climb_mode_ap.png")
+	I_CLIMB_MODE_AP = RuleImage(roi_front=(1108,662,139,30), roi_back=(1071,495,186,218), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/climb/as_climb_mode_ap.png")
 	# 100体爬塔标志 
 	I_CLIMB_MODE_AP100 = RuleImage(roi_front=(1102,667,164,28), roi_back=(1055,495,218,220), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/climb/as_climb_mode_ap100.png")
 	# 活动爬塔标志 
-	I_CLIMB_MODE_PASS = RuleImage(roi_front=(1148,641,21,21), roi_back=(1118,510,119,186), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/climb/as_climb_mode_pass.png")
+	I_CLIMB_MODE_PASS = RuleImage(roi_front=(156,23,62,29), roi_back=(137,6,152,57), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/climb/as_climb_mode_pass.png")
 	#  
 	I_ACT_FIRE_AP = RuleImage(roi_front=(1129,599,94,50), roi_back=(1080,530,192,190), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/climb/climb_act_fire_ap.png")
 	# 从爬塔主界面进入式神录 
@@ -79,11 +79,11 @@ class ActivityShikigamiAssets:
 
 	# Image Rule Assets
 	# 进入爬塔主界面 
-	I_TO_GENERAL_1 = RuleImage(roi_front=(814,460,110,34), roi_back=(776,402,207,140), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/climb/as_to_general_1.png")
+	I_TO_GENERAL_1 = RuleImage(roi_front=(260,236,34,68), roi_back=(234,199,93,160), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/climb/as_to_general_1.png")
 	# 进入首领战斗页面 
 	I_TO_BATTLE_BOSS = RuleImage(roi_front=(1058,295,112,33), roi_back=(1026,251,193,125), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/climb/as_to_battle_boss.png")
 	#  
-	I_TO_BATTLE_AP = RuleImage(roi_front=(213,251,112,33), roi_back=(168,206,193,125), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/climb/climb_to_battle_ap.png")
+	I_TO_BATTLE_AP = RuleImage(roi_front=(209,434,35,68), roi_back=(203,400,63,148), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/climb/climb_to_battle_ap.png")
 	#  
 	I_TO_BATTLE_AP100 = RuleImage(roi_front=(397,454,107,33), roi_back=(360,409,193,125), threshold=0.8, method="Template matching", profile="High", file="./tasks/ActivityShikigami/as/climb/climb_to_battle_ap100.png")
 

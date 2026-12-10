@@ -2,7 +2,7 @@
   {
     "itemName": "unlock",
     "imageName": "as_unlock.png",
-    "roiFront": "898,656,24,23",
+    "roiFront": "798,651,24,23",
     "roiBack": "752,625,313,92",
     "method": "Template matching",
     "threshold": 0.7,
@@ -12,7 +12,7 @@
   {
     "itemName": "ap_unlock",
     "imageName": "as_ap_unlock.png",
-    "roiFront": "801,651,31,30",
+    "roiFront": "795,652,31,30",
     "roiBack": "758,628,313,92",
     "method": "Template matching",
     "threshold": 0.8,
@@ -22,7 +22,7 @@
   {
     "itemName": "act_fire_ap100",
     "imageName": "climb_act_fire_ap100.png",
-    "roiFront": "1134,590,90,64",
+    "roiFront": "1129,591,90,64",
     "roiBack": "1080,530,192,190",
     "method": "Template matching",
     "threshold": 0.8,
@@ -32,7 +32,7 @@
   {
     "itemName": "as_boss_fire",
     "imageName": "as_as_boss_fire.png",
-    "roiFront": "1130,590,92,47",
+    "roiFront": "1127,602,92,47",
     "roiBack": "1080,530,192,190",
     "method": "Template matching",
     "threshold": 0.8,
@@ -82,8 +82,8 @@
   {
     "itemName": "orchi_select_none",
     "imageName": "climb_orchi_select_none.png",
-    "roiFront": "180,520,38,39",
-    "roiBack": "0,505,240,65",
+    "roiFront": "292,488,38,39",
+    "roiBack": "39,464,309,86",
     "method": "Template matching",
     "threshold": 0.8,
     "profile": "High",
@@ -102,7 +102,7 @@
   {
     "itemName": "climb_mode_ap",
     "imageName": "as_climb_mode_ap.png",
-    "roiFront": "1092,664,140,29",
+    "roiFront": "1108,662,139,30",
     "roiBack": "1071,495,186,218",
     "method": "Template matching",
     "threshold": 0.8,
@@ -122,8 +122,8 @@
   {
     "itemName": "climb_mode_pass",
     "imageName": "as_climb_mode_pass.png",
-    "roiFront": "1148,641,21,21",
-    "roiBack": "1118,510,119,186",
+    "roiFront": "156,23,62,29",
+    "roiBack": "137,6,152,57",
     "method": "Template matching",
     "threshold": 0.8,
     "profile": "High",
