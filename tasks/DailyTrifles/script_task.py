@@ -9,7 +9,8 @@ from datetime import time, datetime, timedelta
 from decimal import Decimal
 from module.atom.image import RuleImage
 from module.atom.ocr import RuleOcr
-from ppocronnx.predict_system import BoxedResult, TextDetector, get_rotate_crop_image
+from module.ocr.common import BoxedResult
+from ppocronnx.predict_system import TextDetector, get_rotate_crop_image
 
 from tasks.Component.config_base import Time
 from tasks.DailyTrifles.page import page_store_gift_room, page_friends_luck, page_guild_wish

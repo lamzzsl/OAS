@@ -383,7 +383,7 @@ class ChessRoundStateMixin:
             frame = self.F_CHESS_DETAIL_HYAKKI
         else:
             frame = self.F_CHESS_DETAIL_MONSTER if monster else self.F_CHESS_DETAIL_NORMAL
-        values = frame.execute(self)
+        values = frame.execute(self, ocr_read=self.ocr_read)
         result = (monster, values)
         self._detail_frame_cache = image, result, captured_at
         return result

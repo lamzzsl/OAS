@@ -13,7 +13,8 @@
       "emulatorinfo_name": "",
       "emulatorinfo_path": "",
       "emulator_window_minimize": false,
-      "run_background_only": false
+      "run_background_only": false,
+      "resource_precache_enable": false
     },
     "error": {
       "handle_error": true,
@@ -82,6 +83,9 @@
     "battle": {
       "battle_timeout": 420,
       "on_takeover": "finish"
+    },
+    "ocr": {
+      "save_ocr_log": false
     },
     "team_flow": {
       "enable": false,

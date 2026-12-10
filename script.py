@@ -33,7 +33,12 @@ from module.logger import logger
 from module.exception import *
 from module.server.i18n import I18n
 from module.image.rpc import ensure_image_server_ready
-from module.ocr.rpc import ensure_ocr_server_ready
+from module.ocr.rpc import (
+    ensure_ocr_server_ready,
+    set_ocr_logging_enabled,
+    set_ocr_model_size,
+    get_ocr_client,
+)
 from module.script import ScriptRuntimeController, ScriptRuntimeDecision
 from tasks.Restart.server_update import delay_pending_tasks_for_server_update, is_server_update_window
 from module.server.log_service import build_error_log_dir_name
@@ -61,6 +66,10 @@ class Script:
         self.task_hoarding_released = False
         # 运行loop的线程
         self.loop_thread: Thread = None
+        set_ocr_model_size('medium')
+        self.resource_precache_enable = bool(
+            self.config.script.device.resource_precache_enable
+        )
         self.anti_ban_guard: AntiBanGuard = AntiBanGuard()
 
     @cached_property
@@ -430,6 +439,7 @@ class Script:
             logger.error(f'Invalid command `{command}`')
 
         self._reset_task_runtime_outcome()
+        set_ocr_logging_enabled(self.config.global_game.ocr.save_ocr_log)
         try:
             self.device.screenshot()
             module_name = 'script_task'
@@ -463,6 +473,14 @@ class Script:
             logger.set_file_logger(self.config_name, do_cleanup=True)
         start_day = date.today()
         logger.info(f'Start scheduler loop: {self.config_name}')
+        if self.resource_precache_enable:
+            logger.info('Resource precache enabled: warming up OCR model')
+            try:
+                get_ocr_client().warmup()
+            except Exception as exc:
+                logger.exception(exc)
+                raise ScriptError('OCR model resource precache failed') from exc
+            logger.info('Resource precache completed; scheduler tasks can start')
         self.config.model.running_task = ''
         self.anti_ban_guard.reset()
 

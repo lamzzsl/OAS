@@ -274,6 +274,8 @@
         <source>package_name_help</source>
         <translation>模拟器上装有多个游戏客户端时，需要手动选择服务器</translation>
     </message>
+	<message><source>resource_precache_enable</source><translation>预缓存 OCR 模型</translation></message>
+	<message><source>resource_precache_enable_help</source><translation>默认关闭。开启后，脚本启动时会先将当前使用的 PaddleOCR 模型加载到 OCR 服务内存，预缓存完成后才开始执行任务。</translation></message>
 	<message><source>PackageName</source><translation>游戏客户端</translation></message>
 	<message><source>ScreenshotMethod</source><translation>模拟器截屏方案</translation></message>
 	<message><source>ControlMethod</source><translation>模拟器控制方案</translation></message>
